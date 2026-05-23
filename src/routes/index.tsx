@@ -7,6 +7,7 @@ import gallerySilk from "@/assets/gallery-silk.jpg";
 import galleryGeometry from "@/assets/gallery-geometry.jpg";
 import galleryMonolith from "@/assets/gallery-monolith.jpg";
 import { projects } from "@/data/projects";
+import founder from "@/assets/founder.jpg";
 import { Reveal } from "@/components/Reveal";
 
 export const Route = createFileRoute("/")({
@@ -262,7 +263,7 @@ function Index() {
               <div className="relative">
                 <div className="w-full aspect-[4/5] overflow-hidden rounded-[min(1vw,24px)] ring-1 ring-foreground/5">
                   <img
-                    src={new URL("@/assets/founder.jpg", import.meta.url).href}
+                    src={founder}
                     alt="Muhammad Usman, founder of Orbit Technologies"
                     loading="lazy"
                     className="w-full h-full object-cover"

@@ -74,9 +74,6 @@ const services = [
   },
 ];
 
-export default function _() {
-  return null;
-}
 
 function ServicesPage() {
   return (
