@@ -4,14 +4,12 @@ export function Reveal({
   children,
   delay = 0,
   className = "",
-  as: Tag = "div",
 }: {
   children: ReactNode;
   delay?: number;
   className?: string;
-  as?: keyof JSX.IntrinsicElements;
 }) {
-  const ref = useRef<HTMLElement | null>(null);
+  const ref = useRef<HTMLDivElement | null>(null);
   const [visible, setVisible] = useState(false);
 
   useEffect(() => {
@@ -32,15 +30,13 @@ export function Reveal({
 
   const style: CSSProperties = { transitionDelay: `${delay}ms` };
 
-  // @ts-expect-error - dynamic tag ref
   return (
-    // @ts-expect-error - dynamic tag
-    <Tag
+    <div
       ref={ref}
       style={style}
       className={`reveal ${visible ? "is-visible" : ""} ${className}`}
     >
       {children}
-    </Tag>
+    </div>
   );
 }
